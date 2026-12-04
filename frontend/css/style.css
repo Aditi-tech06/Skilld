@@ -1,0 +1,675 @@
+
+*{
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+body{
+    background-color: #f7f1ff;
+    color: #211d29;
+    font-family: Arial,sans-serif;
+    margin: 0;
+}
+
+.navbar-container{
+    background-color: #D5C3E8;
+    margin:  0;
+    padding: 22px 24px;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.link-body-emphasis{
+    font-family: Georgia,serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #211d29;
+    text-decoration: none;
+}
+
+.nav-link{
+    font-size: 16px;
+    color: #393342;
+    text-decoration: none;
+    padding: 10px 14px;
+}
+
+.nav-link.active{
+    color: #6545c5;
+    border-bottom: 2px solid #6545c5;
+    border-radius: 0;
+}
+
+.get-started-btn{
+    background-color: #6545c5;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+}
+
+.page-content{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 40px;
+}
+
+.future-heading{
+    font-family: inherit;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #6545c5;
+    margin-top: 0;
+}
+
+.skilld-name{
+    font-family: Georgia,serif;
+    font-size: 34px;
+    font-weight: bold;
+    color: #211d29;
+    display: inline-block;
+    position: relative;
+}
+
+.skilld-name::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+    width: 100%;
+    height: 12px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M2 11 C30 1 75 1 118 4' stroke='%236545c5' stroke-width='3.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+.feature-image{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.feature-card{
+    background-color: #E6DAF1;
+    border: 1px solid #e8d9fa;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 5px 15px rgba(91, 54, 145, 0.08);
+    transition: transform 0.3s ease;
+    margin: 0;
+}
+
+.feature-card:hover{
+    transform: translateY(-4px);
+}
+
+.why-heading {
+    display: block;
+    width: 100%;
+    text-align: center !important;
+    font-weight: 700;
+    color: #583A91;
+    font-size: 42px;
+    margin-bottom: 12px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.why-subtitle {
+    text-align: center;
+    color: #40334F;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.why-section{
+    margin-top: 70px;
+}
+
+#home{
+    padding-top: 20px;
+}
+
+.journey-card{
+    background-color: #ede5f7;
+    border: 1px solid #e3d7f2;
+    border-radius: 20px;
+    padding: 24px;
+    height: 100%;
+    max-width: 275px;
+    min-height: 240px;
+    margin: 0 auto;
+    padding: 24px;
+    border-radius: 20px;
+}
+
+.feature-pic{
+    width: 170px;
+    height: 150px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: block;
+    margin: 0 auto;
+}
+
+.journey-card h2{
+    font-size: 22px;
+    line-height: 1.2;
+    font-weight: 600;
+    margin-top: 2px;
+    margin-bottom: 4px;
+}
+
+.journey-card p{
+    margin-top: 6px;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+
+.why-skilld{
+    margin-top: 100px;
+}
+
+.feature-visual{
+    width: 100%;
+    height: auto;
+    display: block;
+    padding: 0;
+}
+
+.feature-title{
+    font-family: Georgia,serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.05;
+    color: #24104f;
+    max-width: 370px;
+    margin-bottom: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.features-description{
+    font-size:18px;
+    line-height: 1.5;
+    color: #40384f;
+    max-width: 370px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.feature-copy{
+    transform: translateY(-50px);
+    padding-left: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.feature-copy::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 15%;
+    transform: none;
+    height: 85%;
+    border-left: 2px solid #d8c5ee;
+}
+
+.features-section{
+    margin-top: 60px;
+}
+
+.software-development{
+    text-align: center;
+}
+
+.data-analytics{
+    text-align: center;
+}
+
+.artificial-intelligence{
+    text-align: center;
+}
+
+.cybersecurity {
+    text-align: center;
+}
+
+.design-userexperience{
+    text-align: center;
+}
+
+.explore-all-btn{
+    display: inline-block;
+    text-decoration: none;
+    background-color: #9670d0;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-size: 17px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(100,60,150,0.2);
+}
+
+.explore-all-btn:hover{
+    background-color: #8058bd;
+    color: white;
+}
+
+/* Slightly lower the Explore All button */
+.album .text-center.mt-0{
+    margin-top: 24px !important;
+    padding-bottom: 12px;
+}
+
+/* Keep the career cards area the same pale purple */
+.album.bg-body-tertiary{
+    background-color: #f7f1ff !important;
+}
+
+.career-btn {
+    background-color: #eee3ff;
+    color: #442080;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 600;
+}
+
+.career-btn:hover {
+    background-color: #dfccff;
+    color: #351465;
+}
+
+.build-section{
+    background-color: #f7f1ff;
+    padding: 80px 0 35px;
+}
+
+.build-description{
+    font-size: 17px;
+    color: #51466a;
+    max-width: 900px;
+    margin: 0 auto 45px;
+    line-height: 1.6;
+}
+
+.build-point{
+    align-items: center;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.build-item{
+    padding: 10px;
+}
+
+.build-item img{
+    width: 85px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.build-item h5{
+    color: #38216b;
+    font-size: 19px;
+    font-weight: 600;
+    padding: 15px 10px;
+}
+
+@media (min-width: 992px) {
+    .build-section > .container {
+        width: 100%;
+        max-width: 1140px;
+    }
+
+    .build-title {
+        width: 100%;
+        max-width: none;
+    }
+
+    .build-point {
+        width: 100%;
+        max-width: 1000px;
+    }
+}
+
+.build-point > div:not(:last-child){
+    border-right: 2px solid #c9b4ed;
+}
+
+body>footer{
+    background-color: #D5C3E8;
+    padding-bottom: 0;
+}
+
+/* =================================
+   SKILLD - MOBILE RESPONSIVENESS
+   ================================= */
+
+@media (max-width: 767.98px) {
+
+    /* 1. GENERAL PAGE SPACING */
+    .page-content {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px 16px;
+        margin: 0 auto;
+    }
+
+    /* 2. NAVBAR */
+    body > header > .container-fluid {
+        padding: 14px 12px;
+    }
+
+    body > header > .container-fluid > header {
+        flex-direction: column;
+        gap: 14px;
+        padding: 10px 0;
+    }
+
+    .skilld-name {
+        font-size: 30px;
+    }
+
+    .nav.nav-pills {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2px;
+        margin: 0 auto !important;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        padding: 7px 9px;
+    }
+
+    body > header > .container-fluid > header > .d-flex {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .get-started-btn {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+    /* 3. HERO SECTION */
+    #home {
+        padding-top: 20px !important;
+    }
+
+    #home .row {
+        text-align: center;
+    }
+
+    #home .row > div:first-child {
+        width: 100%;
+    }
+
+    #home .row > div:first-child img {
+        width: 90%;
+        max-width: 340px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    #home .row > div:last-child {
+        width: 100%;
+    }
+
+    #home h1.display-5 {
+        font-size: 34px !important;
+        line-height: 1.15;
+    }
+
+    #home .future-heading {
+        font-size: 40px !important;
+        line-height: 1.1;
+    }
+
+    #Home .lead {
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 340px;
+        margin: 12px auto 20px;
+    }
+
+    #home .grid,
+    #Home .d-grid {
+        justify-content: center;
+    }
+
+    #home .btn {
+        font-size: 14px;
+    }
+
+    /* 4. WHY SKILLD */
+    .why-section {
+        margin-top: 35px;
+    }
+
+    .why-heading {
+        font-size: 34px !important;
+        line-height: 1.2;
+    }
+
+    .why-subtitle {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
+
+    .feature-card {
+        padding: 16px;
+        gap: 14px;
+        border-radius: 16px;
+    }
+
+    .feature-image {
+        width: 76px;
+        height: 76px;
+        object-fit: contain;
+    }
+
+    .feature-card h4 {
+        font-size: 17px;
+    }
+
+    .feature-card p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* 5. HOW SKILLD WORKS */
+    .journey-card {
+        max-width: 100%;
+        min-height: auto;
+        height: auto;
+        margin: 0 auto 18px;
+        padding: 20px;
+    }
+
+    .feature-pic {
+        width: 130px;
+        height: 115px;
+        object-fit: contain;
+    }
+
+    .journey-card h2 {
+        font-size: 19px;
+    }
+
+    .journey-card p {
+        font-size: 14px;
+    }
+
+    .why-skilld {
+        font-size: 34px !important;
+        line-height: 1.2;
+    }
+
+    /* 6. OUR FEATURES */
+    .features-section {
+        margin-top: 35px;
+    }
+
+    .features-section .row {
+        gap: 20px;
+    }
+
+    .features-section .row > div:first-child {
+        width: 100%;
+    }
+
+    .features-section .row > div:first-child img {
+        display: block;
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        margin: 0 auto;
+        object-fit: contain;
+    }
+
+    .feature-copy {
+        width: 100%;
+        transform: none;
+        padding: 10px 0;
+    }
+
+    .feature-copy::before {
+        display: none;
+    }
+
+    .feature-copy h1 {
+        font-size: 34px !important;
+        line-height: 1.2;
+        max-width: 100%;
+        margin: 0 auto 16px;
+    }
+
+    .features-description {
+        font-size: 15px;
+        max-width: 100%;
+        line-height: 1.6;
+    }
+
+    /* 7. CAREER PATHS INTRODUCTION */
+    .page-content > section .row {
+        text-align: center;
+    }
+
+    .page-content > section .row img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* CAREER PATH CARDS */
+    .album {
+        padding-top: 20px !important;
+        background-color: #f7f1ff !important;
+    }
+
+    .album .card {
+        height: auto;
+        min-height: 0;
+        margin-bottom: 12px;
+    }
+
+    .album .card > img {
+        width: 100%;
+        height: 110px;
+        object-fit: contain;
+    }
+
+    .album .card-body {
+        padding: 12px;
+    }
+
+    .career-btn {
+        font-size: 13px;
+        padding: 8px 16px;
+    }
+
+    .explore-all-btn {
+        max-width: 100%;
+        font-size: 15px;
+        padding: 12px 20px;
+    }
+
+    /* 8. BUILT FOR STUDENTS */
+    .build-section {
+        padding: 38px 16px;
+        background-color: #f7f1ff;
+    }
+
+    .build-section .why-skilld {
+        font-size: 32px !important;
+    }
+
+    .build-description {
+        font-size: 15px;
+        margin: 0 auto 25px;
+        line-height: 1.6;
+    }
+
+    .build-point {
+        max-width: 100%;
+        margin: 20px auto;
+        row-gap: 22px;
+    }
+
+    .build-point > div {
+        border-right: none !important;
+    }
+
+    .build-item {
+        padding: 10px 6px;
+    }
+
+    .build-item img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .build-item h5 {
+        font-size: 16px;
+    }
+
+    /* 9. FOOTER */
+    body > footer {
+        padding: 0 12px;
+    }
+
+    body > footer .container > footer {
+        flex-direction: column;
+        justify-content: center;
+        gap: 16px;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    body > footer .container > footer .nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    body > footer .container > footer .nav-link {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+}
